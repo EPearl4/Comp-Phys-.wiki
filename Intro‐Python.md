@@ -1,0 +1,6 @@
+-reviewed how to use NumPy 
+-used different print statements 
+- went over functions and how to return values from the function 
+- refreshed on loops and different conditional statements 
+- did basic plotting 
+- made a function of our own using if and elif statements 
