@@ -6,7 +6,7 @@
 - made a function of our own using if and elif statements 
 
 
-'''python
+```python
 def lucky7(test_value):
   if (test_value > 10): 
     print("This is greater than 10")
