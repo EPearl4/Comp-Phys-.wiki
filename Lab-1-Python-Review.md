@@ -1,6 +1,6 @@
 # Goal
 The goal of this notebook is to help you review some of the basics of Python.
-#Overview 
+# Overview 
 
 
 * We read through the code and edited the mistakes
