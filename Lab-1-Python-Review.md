@@ -10,6 +10,7 @@ The goal of this notebook is to help you review some of the basics of Python.
 * Did some challenging conditional statements to detect errors in code 
 * Reviewed basic functions 
 * Did some plotting which position, velocity and acceleration of an object 
+## Functions 
 ```
 import numpy as np
 from matplotlib import pyplot as plt
