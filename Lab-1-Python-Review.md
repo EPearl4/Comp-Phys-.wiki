@@ -1,4 +1,8 @@
-In this Lab, we reviewed different techniques used in Python to complete tasks given 
+# Goal
+The goal of this notebook is to help you review some of the basics of Python.
+#Overview 
+
+
 * We read through the code and edited the mistakes
 * Used text boxes to type kinematic equations(referenced past material) used latex to type the equations 
 * Reviewed lists and how to print lists, also used append statements to add to lists 
