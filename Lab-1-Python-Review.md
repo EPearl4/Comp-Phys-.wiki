@@ -53,4 +53,4 @@ plt.ylabel("Acceleration")
 #plt.title("Acceleration Vs. Time ")
 
 ```
-
+## Graphs + Figures 
