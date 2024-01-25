@@ -76,5 +76,4 @@ plt.ylabel("Acceleration")
 ## Graphs + Figures 
 These three plots are from the ball being thrown 
 ![download](https://github.com/EPearl4/Comp-Phys-/assets/156846573/6326d960-3715-45bf-bc17-c9219e666acb)
-![download (1)](https://github.com/EPearl4/Comp-Phys-/assets/156846573/66eb4669-386c-4190-9dd0-b2d9780d426b)
-![download (2)](https://github.com/EPearl4/Comp-Phys-/assets/156846573/f46c8f35-b8b9-4322-afd6-0695a18c7c47)
+
