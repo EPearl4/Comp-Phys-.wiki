@@ -11,6 +11,26 @@ The goal of this notebook is to help you review some of the basics of Python.
 * Reviewed basic functions 
 * Did some plotting which position, velocity and acceleration of an object 
 ## Functions 
+This is an example of one of the basic functions we did turning feet into miles 
+```
+def feet2miles(feet):
+  return feet/5280
+
+
+
+
+# This part is for testing the above.
+
+m = feet2miles(5280)
+print(m) # Should be 1
+
+m = feet2miles(1)
+print(m)
+
+m = feet2miles(1000)
+print(m)
+```
+This code is for three separate plots that show the position, velocity, and acceleration of a ball thrown 
 ```
 import numpy as np
 from matplotlib import pyplot as plt
@@ -54,3 +74,7 @@ plt.ylabel("Acceleration")
 
 ```
 ## Graphs + Figures 
+These three plots are from the ball being thrown 
+![download](https://github.com/EPearl4/Comp-Phys-/assets/156846573/6326d960-3715-45bf-bc17-c9219e666acb)
+![download (1)](https://github.com/EPearl4/Comp-Phys-/assets/156846573/66eb4669-386c-4190-9dd0-b2d9780d426b)
+![download (2)](https://github.com/EPearl4/Comp-Phys-/assets/156846573/f46c8f35-b8b9-4322-afd6-0695a18c7c47)
