@@ -1,10 +1,10 @@
-#Goal 
+# Goal 
 
 The goal of this lab is to introduce the basic plotting and visualization functions that we will use throughout the semester.
-#Tools 
+# Tools 
 
 The main tool that we will use for plotting functions and data is Matplotlib
-#OverView 
+# OverView 
 
 * Started off with warm-up functions using the Modulo Operator which shows if we have a remainder 
 *Created an OddEven function which takes in a number and gives a response depending on whether it is odd or even 
@@ -15,7 +15,7 @@ The main tool that we will use for plotting functions and data is Matplotlib
 *Used different kids of plots like histograms, sub plots and, 3D plots 
 
 
-##Functions 
+## Functions 
 This is the OddEven function where it takes in a number and give a response
 ```
 def oddeven(integer):
@@ -68,7 +68,7 @@ plt.title("All Three fucntions", fontsize=10)
 plt.xlabel("Theta",fontsize=10)
 
 ```
-##Graphs + Figures
+## Graphs + Figures
 ![image](https://github.com/EPearl4/Comp-Phys-/assets/156846573/82632861-e440-4dee-a8c3-64970205e4d0)
 ![image](https://github.com/EPearl4/Comp-Phys-/assets/156846573/e2611084-718e-4a90-ac02-b0fcec09b7d6)
 ![image](https://github.com/EPearl4/Comp-Phys-/assets/156846573/2de2c235-9bdc-4b51-8f34-868d567c44ba)
