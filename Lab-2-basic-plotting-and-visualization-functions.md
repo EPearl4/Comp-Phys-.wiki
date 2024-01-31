@@ -1,6 +1,6 @@
 #Goal 
 The goal of this lab is to introduce the basic plotting and visualization functions that we will use throughout the semester.
-##Tools 
+#Tools 
 The main tool that we will use for plotting functions and data is Matplotlib
 #OverView 
 * Started off with warm-up functions using the Modulo Operator which shows if we have a remainder 
@@ -65,7 +65,7 @@ plt.title("All Three fucntions", fontsize=10)
 plt.xlabel("Theta",fontsize=10)
 
 ```
-##Graphs
+##Graphs + Figures
 ![image](https://github.com/EPearl4/Comp-Phys-/assets/156846573/82632861-e440-4dee-a8c3-64970205e4d0)
 ![image](https://github.com/EPearl4/Comp-Phys-/assets/156846573/e2611084-718e-4a90-ac02-b0fcec09b7d6)
 ![image](https://github.com/EPearl4/Comp-Phys-/assets/156846573/2de2c235-9bdc-4b51-8f34-868d567c44ba)
