@@ -1,8 +1,11 @@
 #Goal 
+
 The goal of this lab is to introduce the basic plotting and visualization functions that we will use throughout the semester.
 #Tools 
+
 The main tool that we will use for plotting functions and data is Matplotlib
 #OverView 
+
 * Started off with warm-up functions using the Modulo Operator which shows if we have a remainder 
 *Created an OddEven function which takes in a number and gives a response depending on whether it is odd or even 
 *Learned how to read in data using "!wget" and how to pull data out by columns. 
