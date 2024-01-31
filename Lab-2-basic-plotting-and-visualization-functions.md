@@ -7,12 +7,12 @@ The main tool that we will use for plotting functions and data is Matplotlib
 # OverView 
 
 * Started off with warm-up functions using the Modulo Operator which shows if we have a remainder 
-*Created an OddEven function which takes in a number and gives a response depending on whether it is odd or even 
-*Learned how to read in data using "!wget" and how to pull data out by columns. 
-*Created 2 graphs from the data we pulled out based on the Magnitude and Temperature of the stars
+* Created an OddEven function which takes in a number and gives a response depending on whether it is odd or even 
+* Learned how to read in data using "!wget" and how to pull data out by columns. 
+* Created 2 graphs from the data we pulled out based on the Magnitude and Temperature of the stars
 * We also learned how to pull in photos and graph them ourselves 
-*We fit a straight line to data from the data collected by Rober Millikan in the Photo Electric effect experiment he composed 
-*Used different kids of plots like histograms, sub plots and, 3D plots 
+* We fit a straight line to data from the data collected by Rober Millikan in the Photo Electric effect experiment he composed 
+* Used different kids of plots like histograms, sub plots and, 3D plots 
 
 
 ## Functions 
