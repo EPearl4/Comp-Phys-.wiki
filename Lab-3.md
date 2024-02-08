@@ -50,7 +50,7 @@ plt.ylabel('nuclei')
 ![image](https://github.com/EPearl4/Comp-Phys-/assets/156846573/7d7540f8-75e4-4485-8a59-bd471a9a9299)
 
 ## We then plotted the function using different timesteps to see how that affected the accuracy of the approximation
-'''
+```
 # code to get number of nuclei and time for dt = 0.05 s
 dt1 = .05
 initial1= initialize (N0,tau,tmax,dt1)
