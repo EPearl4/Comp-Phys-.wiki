@@ -8,6 +8,7 @@ from matplotlib import pyplot as plt
 ```
 # Overview 
 ## The first step was to write a function that set up the time and number arrays 
+In this, we used "int" to make nsteps an integer of the value from tmax/dt. nsteps is then used in time and number of nuclei which is being returned 
 ```
 def initialize (N0,tau,tmax,dt):
   nsteps=int(tmax/dt)
