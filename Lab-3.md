@@ -7,7 +7,7 @@ import numpy as np
 from matplotlib import pyplot as plt
 ```
 # Overview 
-##The first step was to write a function that set up the time and number arrays 
+## The first step was to write a function that set up the time and number arrays 
 ```
 def initialize (N0,tau,tmax,dt):
   nsteps=int(tmax/dt)
