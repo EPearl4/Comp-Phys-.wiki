@@ -26,5 +26,25 @@ def calcualte (t,n_nuclei,dt,tau):
     n_nuclei[i] = n_nuclei[i-1] - n_nuclei[i-1]/tau * dt
   return t, n_nuclei
 ```
-# Functions 
+We then called the code and gave initial values 
+
 # Graphs + Figures 
+## After running our code we made plots of the Nuclei serving over time and compared it to the Analyitc solution 
+```
+# plot the number of nuclei versus time using black squares
+figure = plt.figure()
+plt.plot(calc[0],calc[1], marker ='s', color='k')
+plt.title('Surviving Nuclei 0ver time')
+plt.xlabel('time')
+plt.ylabel('nuclei')
+# plot the analytic solution using a solid black line
+tline=np.linspace(0,tmax,100)
+yline=N0*np.exp(-tline/tau)
+plt.figure()
+plt.plot(tline,yline,'k-')
+plt.title('analytic solution')
+plt.xlabel('time')
+plt.ylabel('nuclei')
+```
+![image](https://github.com/EPearl4/Comp-Phys-/assets/156846573/e82be4d4-322e-46a1-a620-0ae80279917a)
+![image](https://github.com/EPearl4/Comp-Phys-/assets/156846573/7d7540f8-75e4-4485-8a59-bd471a9a9299)
