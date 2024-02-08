@@ -48,3 +48,33 @@ plt.ylabel('nuclei')
 ```
 ![image](https://github.com/EPearl4/Comp-Phys-/assets/156846573/e82be4d4-322e-46a1-a620-0ae80279917a)
 ![image](https://github.com/EPearl4/Comp-Phys-/assets/156846573/7d7540f8-75e4-4485-8a59-bd471a9a9299)
+
+## We then plotted the function using different timesteps to see how that affected the accuracy of the approximation
+'''
+# code to get number of nuclei and time for dt = 0.05 s
+dt1 = .05
+initial1= initialize (N0,tau,tmax,dt1)
+calc1 = calcualte (initial[0],initial[1],dt1,tau)
+
+# code to get number of nuclei and time for dt = 0.2 s
+dt2 = .2
+initial2= initialize (N0,tau,tmax,dt2)
+calc2 = calcualte (initial[0],initial[1],dt2,tau)
+
+# code to get number of nuclei and time for dt = 0.5 s
+dt3 = .5
+initial3= initialize (N0,tau,tmax,dt3)
+calc3 = calcualte (initial[0],initial[1],dt3,tau)
+```
+```
+figure = plt.figure()
+plt.plot(calc1[0],calc1[1],'gs',label='dt=.05')
+plt.plot(calc2[0],calc2[1],'bo',label='dt=.2')
+plt.plot(calc3[0],calc3[1],'vy',label='dt=.5')
+plt.plot(tline,yline,'k-',label='analytic')
+plt.title('Surviving Nuclei 0ver time')
+plt.xlabel('time')
+plt.ylabel('nuclei')
+plt.legend()
+```
+![image](https://github.com/EPearl4/Comp-Phys-/assets/156846573/755933eb-9bea-48ac-a81a-0c2a3f9eda2a)
