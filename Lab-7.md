@@ -16,7 +16,7 @@ def trap(x,y):
     Area += 1/2*(y[i]+y[i-1])*(x[i]-x[i-1])
   return Area
 ```
-## Calculate area Under half circle
+## Calculate area Under half circle function 
 The area of a circle is r= sqrt(x^2+y^2). To make this a half-circle you simply multiply by 1/2.
 Using that I create a function that will plug in x and r values to that equation which returns the y value. 
 ``` Python 
@@ -25,6 +25,16 @@ def mycircle(x,r=2):
   y = np.sqrt(r**2-x**2)
   return y
 ```
+## Using my circle function in the integration function
+Using the numpy application "linspace" I create a range of values that would be my xmin and xmax to the semicircle. Using the mycicle function I can create y values to plug into the trap function.
+```Python 
+x_vals= np.linspace(-2,2,100)
 
+y = mycircle(x_vals)
+
+Area_circle= trap(x_vals,y)
+
+print(f'The Area unerneath the curve is {Area_circle:.5f}')
+```
 
 # Figures 
