@@ -8,7 +8,7 @@ We worked through a worksheet that gave us an understanding of how the trapezoid
 * With that we were able to take a function that creates a half circle on a graph and compute the area under the half circle by breaking the graph into even increments. Using the function 1/2(y1+y2)+(x2-x1)
 * We then increased the number of increments and compared that with the previous calculation to prove that the increase of increments gives a more precise answer. 
 ## Trap function 
-To create the trap function we used the previous equation in the prelab. This function had to take in an X and Y values then return the integral under a curve which I called Area
+W now had to create the trapezoid function using ideas from the Prelab. This function had to take in X and Y values then return the integral under a curve which I called Area.
 ``` Python 
 def trap(x,y):
   Area = 0
@@ -16,4 +16,15 @@ def trap(x,y):
     Area += 1/2*(y[i]+y[i-1])*(x[i]-x[i-1])
   return Area
 ```
+## Calculate area Under half circle
+The area of a circle is r= sqrt(x^2+y^2). To make this a half-circle you simply multiply by 1/2.
+Using that I create a function that will plug in x and r values to that equation which returns the y value. 
+``` Python 
+def mycircle(x,r=2):
+
+  y = np.sqrt(r**2-x**2)
+  return y
+```
+
+
 # Figures 
