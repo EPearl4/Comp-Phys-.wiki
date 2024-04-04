@@ -100,6 +100,6 @@ print(f"This is my calculated area value using my mcintegrate function, {areaVal
 ```
 
 # Figures 
-Monte Carlo 
+$Monte Carlo 
 ![image](https://github.com/EPearl4/Comp-Phys-/assets/156846573/51efeefc-4c4e-4460-ad35-d3e12cb3d535)
-Pre-Lab Numerical Integration 
+
