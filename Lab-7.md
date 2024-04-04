@@ -47,29 +47,10 @@ print(f'The Percent Error is {percent_error:.4f}')
 ```
 Then to prove that the increase of x increments will create a more exact answer in the linspace function we made the steps 1000 and then plugged that value into the percent error function. 
 
-# Part 3: Integral of the Gaussian Distribution
+## Integral of the Gaussian Distribution
 
-(10 points)
+$f(x) = \frac{1}{\sqrt{2\pi\sigma^2}} \exp\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)$
 
-The gaussian function (aka normal distribution) is:
-$$  f(x) = \frac{1}{\sqrt{2 \pi} \sigma} e^{-\frac{1}{2}\left(\frac{x-\bar{x}}{\sigma}\right)^2} $$
-
-where:
-* $\bar{x}$ is the average of a distribution
-* $\sigma$ is the standard deviation of the distribution
-
-
-Write a function **mygauss** that does the following:
-
-* Input
-  * x
-  * mean
-  * sigma
-
-* calculate $f(x)$
-
-* Return
-  * $f(x)$
 
 
 
