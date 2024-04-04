@@ -36,5 +36,14 @@ Area_circle= trap(x_vals,y)
 
 print(f'The Area unerneath the curve is {Area_circle:.5f}')
 ```
+## Acuraccy 
+Using the common percent error function I compared the expected value(correct value) to the measured value I calculated 
+```Python 
+Actual = (1/2)*(np.pi)*(2**2)
 
+percent_error= (abs(Actual-Area_circle))/(Actual)*100
+
+print(f'The Percent Error is {percent_error:.4f}')
+```
+Then to prove that the increase of x increments will create a more exact answer in the linspace function we made the steps 1000 and then plugged that value into the percent error function. 
 # Figures 
